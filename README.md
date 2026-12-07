@@ -13,13 +13,13 @@ data-driven business decisions.
 
 ## 👩‍💻 About Me
 
-- 🎓 Integrated B.Tech–M.Tech Biotechnology Graduate.
-- 📊 Passionate about Data Analytics and Business Intelligence.
-- 💻 Working with SQL, Python, Power BI, Excel and SAS.
-- 📈 Interested in Data Visualization, Statistical Analysis 
+ 🎓 Integrated B.Tech–M.Tech Biotechnology Graduate.
+ 📊 Passionate about Data Analytics and Business Intelligence.
+ 💻 Working with SQL, Python, Power BI, Excel and SAS.
+ 📈 Interested in Data Visualization, Statistical Analysis 
   and Business Analytics.
-- 🌱 Continuously learning and building real-world projects.
-- 🎯 Aspiring to build a career in Data Analytics.
+ 🌱 Continuously learning and building real-world projects.
+ 🎯 Aspiring to build a career in Data Analytics.
 
 ---
 
