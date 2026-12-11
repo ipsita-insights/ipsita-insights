@@ -36,32 +36,53 @@ data-driven business decisions.
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Projects & Repositories
 
-### 1. Healthcare Data Analytics
-**Predicting 30-Day Hospital Readmission**
+A selection of my hands-on projects in Data Analytics, Healthcare Analytics, Business Intelligence and Machine Learning.
 
-- Analyzing diabetes patient records.
-- Performing data cleaning and exploratory analysis.
-- Identifying patterns associated with hospital readmissions.
+### 🏥 1. Healthcare Data Analytics – 30-Day Hospital Readmission Prediction
 
-**Tools:** SQL, Python, Pandas, NumPy
+**Tech Stack:** SQL Server | Python | Pandas | NumPy | Scikit-learn | Power BI | Streamlit
 
-### 2. Insurance Analytics Dashboard
+- Analysed 101,766 hospital encounters from the Diabetes 130-US Hospitals dataset.
+- Performed SQL-based data cleaning and feature engineering.
+- Developed a four-page interactive Power BI dashboard.
+- Built and evaluated a Random Forest classification model.
+- Performed model interpretation and leakage checks.
+- Developed an interactive Streamlit prediction application.
 
-- Developed a multi-page Power BI dashboard.
-- Analyzed insurance KPIs and customer segments.
-- Created DAX measures and business insights.
+🔗 **[View Project Repository](https://github.com/ipsita-insights/healthcare-readmission-prediction)**
 
-**Tools:** SQL, Power BI, DAX, Excel
+---
 
-### 3. Fraud Detection Analytics
+### 📊 2. Insurance Analytics Dashboard
+
+**Tech Stack:** SQL | Power BI | DAX | Excel
+
+- Developed a six-page interactive insurance analytics dashboard.
+- Analysed customer demographics, policy performance and insurance claims.
+- Created DAX measures and business performance KPIs.
+- Explored insurance trends and customer segmentation.
+
+📌 Repository: Coming soon
+
+---
+
+### 🤖 3. Fraud Detection Analytics
+
+**Tech Stack:** Python | Pandas | NumPy | Machine Learning
 
 - Performing exploratory data analysis.
-- Working on data cleaning and preprocessing.
+- Working on data cleaning and feature engineering.
 - Exploring machine learning approaches for fraud detection.
 
-**Tools:** Python, Pandas, NumPy, Machine Learning
+🚧 Project Status: In Progress
+
+---
+
+### 🔍 Explore My Work
+
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20Repositories-181717?style=for-the-badge&logo=github)](https://github.com/ipsita-insights?tab=repositories)
 
 ---
 
