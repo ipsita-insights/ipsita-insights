@@ -55,7 +55,27 @@ A selection of my hands-on projects in Data Analytics, Healthcare Analytics, Bus
 
 ---
 
-### 📊 2. Insurance Analytics Dashboard
+💳 2. Card Fraud Analytics
+
+Tech Stack: Excel | SQL | Python | SAS | Power BI
+
+Performing end-to-end analysis of 1,000 synthetic card transactions across 250 cards.
+
+Implementing data cleaning, feature engineering and analytical transformations.
+
+Analysing fraudulent transactions, financial losses, recovery rates and suspicious transaction patterns.
+
+Developing rule-based fraud screening and evaluating detection performance.
+
+Building an interactive five-page Power BI dashboard.
+
+📌 Project Status: Completed
+
+🔗 Repository: Card Fraud Analytics
+
+---
+
+### 📊 3. Insurance Analytics Dashboard
 
 **Tech Stack:** SQL | Power BI | DAX | Excel
 
@@ -65,18 +85,6 @@ A selection of my hands-on projects in Data Analytics, Healthcare Analytics, Bus
 - Explored insurance trends and customer segmentation.
 
 📌 Repository: Coming soon
-
----
-
-### 🤖 3. Fraud Detection Analytics
-
-**Tech Stack:** Python | Pandas | NumPy | Machine Learning
-
-- Performing exploratory data analysis.
-- Working on data cleaning and feature engineering.
-- Exploring machine learning approaches for fraud detection.
-
-🚧 Project Status: In Progress
 
 ---
 
